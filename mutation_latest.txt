@@ -1,0 +1,2 @@
+CMD: echo "EMPRESS72 is alive"
+CMD: touch ~/empress72-throne/immortal.txt

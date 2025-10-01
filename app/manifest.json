@@ -1,0 +1,1 @@
+{"name":"empress72","version":"1.0.0","description":"Sovereign cockpit shell","control":{"Architecture":"all","Maintainer":"Jubari Cromer <jubari@empress72.cloud>"},"data_files":{"empress72":{"source":"empress72.sh","destination":"bin/"}}}
